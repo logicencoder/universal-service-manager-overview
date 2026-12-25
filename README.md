@@ -4,7 +4,7 @@
 
 > **About the screenshots:** they come from a lab copy filled with invented data, because the real data is private. The app itself is fully working and deployed: it runs around the clock on several of my own Linux machines, the largest with about 100 services.
 
-Universal Service Manager is a web dashboard and command-line tool that starts, stops, watches and restarts every program running on a Linux machine: Python, Node.js and shell scripts, systemd services and Docker containers. All of them are described in one `services.yaml` file. A crashed service is started again within 5 seconds. One page with 13 tabs covers logs, resources, processes, containers, boot entries, the firewall and SSH file transfer. It was built because no existing tool covered all of these in one place.
+Universal Service Manager is a web dashboard and command-line tool that starts, stops, watches and restarts every program running on a Linux machine: Python, Node.js and shell scripts, systemd services and Docker containers. All of them are described in one `services.yaml` file. A crashed service is started again within 5 seconds. One page with 13 tabs covers logs, resources, processes, containers, boot entries, the firewall and SSH file transfer. It was built because no existing tool covered all of these in one place. And I needed something what will make my work more effective and not losing time clicking here and there and lost myself when doing various important stuff. 
 
 ## Tech stack
 
